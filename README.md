@@ -1,80 +1,80 @@
-<h1 align="center">Olá, eu sou o Inácio 👋</h1>
-<h3 align="center">Software Engineer em formação·</h3>
+<div align="center">
+
+<img src="profile/header.svg" width="100%" alt="Inácio Almeida — Sistemas de Informação no IFES e Dev de Software no TCE-ES" />
+
+<br/>
+
+<a href="https://www.linkedin.com/in/inacioalmeida/"><img src="https://img.shields.io/badge/LINKEDIN-11131b?style=for-the-badge&logo=linkedin&logoColor=a78bfa" alt="LinkedIn" /></a>
+<a href="https://github.com/InacioAlmeida7/sistema-acompanhamento-assinaturas"><img src="https://img.shields.io/badge/TELÃO%20DE%20ASSINATURAS-a78bfa?style=for-the-badge&logo=github&logoColor=0a0b10" alt="Projeto Telão de Assinaturas" /></a>
+<a href="https://github.com/InacioAlmeida7/wp-instagram-feed"><img src="https://img.shields.io/badge/WP%20INSTAGRAM%20FEED-11131b?style=for-the-badge&logo=wordpress&logoColor=22d3ee" alt="Projeto WP Instagram Feed" /></a>
+
+</div>
+
+## <img src="profile/title-about.svg" width="880" alt="01 / Sobre" />
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=InacioAlmeida7&color=0e75b6&style=flat" alt="Visualizações do perfil" />
+  <img src="profile/about-card.svg" width="880" alt="Estudante de Sistemas de Informação no IFES e desenvolvedor de software no TCE-ES (NATI)." />
 </p>
 
----
-
-### 🙋‍♂️ Sobre mim
-
-- 🎓 Estudante de Sistemas de Informação no Instituto Federal do Espírito Santo
-- 🎯 Buscando oportunidade de **estágio em desenvolvimento**
-- ⚡ Curiosidade: Gosto de resolver problemas/algoritimos (OBI, Maratonas de Programação, LeetCode, etc). Sou atleta de vôlei, xadrez e gosto de tocar piano!
-
----
-
-### 🛠️ Tecnologias e ferramentas
-
-**Linguagens**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,java,cs,python" alt="Linguagens" />
-</p>
-
-**Frameworks e CMS**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,react,vite,wordpress" alt="Frontend" />
-</p>
-
-**Banco de dados**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres" alt="Banco de dados" />
-</p>
-
-**Ferramentas e sistemas operacionais**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,windows" alt="Ferramentas" />
-</p>
-
-**Inteligência Artificial**
-
-<p>
-  <img src="https://img.shields.io/badge/GitHub%20Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white" alt="GitHub Copilot" />
-  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" />
-  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
-</p>
-
----
-
-### 🚀 Projeto em destaque
-
-**[meu-teste-pratico](https://github.com/InacioAlmeida7/meu-teste-pratico)** — aplicação em React + TypeScript + Vite.
-🔗 **Demo:** [meu-teste-pratico.vercel.app](https://meu-teste-pratico.vercel.app)
-
-<a href="https://github.com/InacioAlmeida7/meu-teste-pratico">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=InacioAlmeida7&repo=meu-teste-pratico&theme=tokyonight" alt="meu-teste-pratico" />
-</a>
-
----
-
-### 📊 Estatísticas
+## <img src="profile/title-projects.svg" width="880" alt="02 / Projetos em destaque" />
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=InacioAlmeida7&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=InacioAlmeida7&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais usadas" />
+  <a href="https://github.com/InacioAlmeida7/sistema-acompanhamento-assinaturas"><img src="profile/project-assinaturas.svg" width="49%" alt="Telão de Assinaturas" /></a>
+  <a href="https://github.com/InacioAlmeida7/wp-instagram-feed"><img src="profile/project-instagram.svg" width="49%" alt="WP Instagram Feed" /></a>
+  <a href="https://github.com/InacioAlmeida7/gerador-id-irb"><img src="profile/project-irb.svg" width="49%" alt="Simulador ID IRB" /></a>
+  <a href="https://github.com/InacioAlmeida7/ebaTutor"><img src="profile/project-ebatutor.svg" width="49%" alt="ebaTutor" /></a>
+  <a href="https://github.com/InacioAlmeida7/sistemas-peladas"><img src="profile/project-peladas.svg" width="49%" alt="Sistema Peladas" /></a>
+  <a href="https://github.com/InacioAlmeida7/meu-teste-pratico"><img src="profile/project-banestes.svg" width="49%" alt="Gestão Bancária" /></a>
 </p>
 
----
+## <img src="profile/title-stack.svg" width="880" alt="03 / Tecnologias" />
 
-### 📫 Contato
-
-<p>
-  <a href="https://www.linkedin.com/in/inacioalmeida/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
-  <a href="mailto:TODO-seu-email@exemplo.com"><img src="https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,php,cs,py,java,html,css,react,nextjs,vite,nodejs,express,wordpress,dotnet,prisma,postgres,tailwind,git,github,githubactions,linux,vscode,vercel&theme=dark&perline=12" alt="TypeScript, JavaScript, PHP, C#, Python, Java, HTML, CSS, React, Next.js, Vite, Node.js, Express, WordPress, .NET, Prisma, PostgreSQL, Tailwind, Git, GitHub, GitHub Actions, Linux, VS Code e Vercel" />
 </p>
-<!-- TODO: troque os links acima pelo seu LinkedIn e e-mail -->
+
+◆ **LINGUAGENS**<br>
+<kbd>TypeScript</kbd> <kbd>JavaScript</kbd> <kbd>PHP</kbd> <kbd>C#</kbd> <kbd>Python</kbd> <kbd>Java</kbd> <kbd>SQL</kbd> <kbd>HTML5</kbd> <kbd>CSS3</kbd>
+
+◆ **FRONTEND E UI**<br>
+<kbd>React</kbd> <kbd>Next.js</kbd> <kbd>Vite</kbd> <kbd>Tailwind CSS</kbd> <kbd>SVG Inline</kbd>
+
+◆ **BACKEND E CMS**<br>
+<kbd>Node.js</kbd> <kbd>Express</kbd> <kbd>Socket.IO</kbd> <kbd>ASP.NET Core</kbd> <kbd>WordPress</kbd> <kbd>Prisma</kbd> <kbd>PostgreSQL</kbd>
+
+◆ **SEGURANÇA E INTEGRAÇÕES**<br>
+<kbd>Meta Graph API</kbd> <kbd>OpenSSL (AES-256)</kbd> <kbd>HMAC-SHA256</kbd> <kbd>Gutenberg</kbd> <kbd>WPBakery</kbd> <kbd>SharePoint Sync</kbd>
+
+◆ **FERRAMENTAS**<br>
+<kbd>Git</kbd> <kbd>GitHub</kbd> <kbd>GitHub Actions</kbd> <kbd>Linux</kbd> <kbd>VS Code</kbd> <kbd>Vercel</kbd>
+
+## <img src="profile/title-stats.svg" width="880" alt="04 / Atividade" />
+
+<p align="center">
+  <img src="profile/stats.svg" width="880" alt="Estatísticas do GitHub" />
+</p>
+<p align="center">
+  <img src="profile/langs.svg" width="880" alt="Linguagens mais usadas" />
+</p>
+<p align="center">
+  <img src="profile/heatmap.svg" width="880" alt="Contribuições no último ano" />
+</p>
+<p align="center">
+  <img src="profile/heatmap-3d.svg" width="880" alt="Contribuições no último ano em 3D: a altura de cada dia mostra quantas contribuições houve" />
+</p>
+
+## <img src="profile/title-contact.svg" width="880" alt="05 / Contato" />
+
+<div align="center">
+
+<p><em>Aberto a novos desafios, projetos e boas conversas sobre tecnologia e algoritmos.</em></p>
+
+<a href="https://www.linkedin.com/in/inacioalmeida/">LinkedIn</a> ·
+<a href="https://ebatutor.vercel.app">ebaTutor</a> ·
+<a href="https://github.com/InacioAlmeida7?tab=repositories">Repositórios</a>
+
+<br/><br/>
+
+<img src="profile/footer.svg" width="100%" alt="Obrigado pela visita" />
+
+</div>
